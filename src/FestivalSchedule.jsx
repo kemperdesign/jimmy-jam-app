@@ -50,9 +50,9 @@ export default function FestivalSchedule({
       photo: '/images/event-photos/dsc08414.jpg'
     },
     {
-      badge: 'Tournaments',
-      title: 'Cornhole & Classic Car Show',
-      subtitle: '$25 Blind Draw Cornhole + Vintage Cars & Motorcycles',
+      badge: 'Car Show',
+      title: 'Classic Car Show',
+      subtitle: 'Vintage Cars, Trucks & Motorcycles',
       date: 'Saturday, January 9, 2027',
       venue: EVENT_VENUE_NAME,
       cta: 'Register to Compete',
@@ -68,6 +68,7 @@ export default function FestivalSchedule({
     { id: 'tastings', label: 'BBQ & Tastings', icon: BbqGrillBadge, isCustomIcon: true },
     { id: 'music', label: 'Live Music', icon: PerformersBadge, isCustomIcon: true },
     { id: 'tournaments', label: 'Tournaments', icon: Trophy },
+    { id: 'shows', label: 'Shows & Kids', icon: Flame },
     { id: 'my', label: `My Schedule (${mySchedule.length})`, icon: Heart }
   ];
 

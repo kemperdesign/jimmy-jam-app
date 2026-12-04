@@ -26,12 +26,12 @@ export default function FestivalGuide({
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
               <span className="font-black text-red-600 block text-sm">10:00 AM</span>
               <span className="font-bold text-slate-900">Gates & Vendor Village Open</span>
-              <p className="text-slate-500 mt-0.5">Free admission. Live music and food trucks commence.</p>
+              <p className="text-slate-500 mt-0.5">All proceeds go to support local charity. Kids 10 & under are FREE! Live music and food trucks commence.</p>
             </div>
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
               <span className="font-black text-red-600 block text-sm">11:00 AM – 3:00 PM</span>
-              <span className="font-bold text-slate-900">Chili & Chowder Cook-Off</span>
-              <p className="text-slate-500 mt-0.5">Sample award-winning recipes with $1 tasting tokens.</p>
+              <span className="font-bold text-slate-900">Chili Cook-Off (Tasting Event)</span>
+              <p className="text-slate-500 mt-0.5">Sample chili creations from competing teams.</p>
             </div>
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
               <span className="font-black text-red-600 block text-sm">2:00 PM – 4:00 PM</span>

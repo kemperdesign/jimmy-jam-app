@@ -275,8 +275,6 @@ const JimmyJamApp = () => {
   // windows actually confirmed there. We don't invent a fake schedule beyond that.
   const detailedSchedule = [
     { date: EVENT_DATE_LABEL, dateStr: 'Main Event', events: [
-      { time: '10:00 AM', title: 'Cornhole Sign-Ups Open ($25/person, blind draw)', location: EVENT_VENUE_NAME, icon: '🌽' },
-      { time: '11:00 AM', title: 'Cornhole Tournament Starts', location: EVENT_VENUE_NAME, icon: '🌽' },
       { time: '11:00 AM – 3:00 PM', title: 'Chili & Chowder People’s Choice Tasting (15+ Teams)', location: EVENT_VENUE_NAME, icon: '🌶️' },
       { time: '2:00 PM – 4:00 PM', title: 'BBQ People’s Choice Tasting (60+ Teams)', location: EVENT_VENUE_NAME, icon: '🍖' }
     ]},
@@ -352,7 +350,7 @@ const JimmyJamApp = () => {
       title: 'BBQ Slam Events',
       icon: '🏆',
       url: 'https://jimmyjambbqslam.com/bbq-slam-events',
-      description: 'The main event day: People’s Choice chili/chowder and BBQ tastings, the Cornhole Tournament, and live music all day long. See the Schedule tab for exact times.'
+      description: 'The main event day: People’s Choice chili/chowder and BBQ tastings, and live music all day long. See the Schedule tab for exact times.'
     },
     {
       title: 'BBQ Competition',
@@ -516,18 +514,6 @@ const JimmyJamApp = () => {
       url: 'https://pci.jotform.com/form/260406377587163'
     },
     {
-      icon: '🌽',
-      title: 'Cornhole Tournament',
-      price: 25,
-      priceLabel: '$25 per person',
-      features: [
-        'Blind draw format',
-        'Sign-ups open at 10:00am',
-        'Tournament starts at 11:00am'
-      ],
-      url: 'https://pci.jotform.com/form/260406377587163'
-    },
-    {
       icon: '🚗',
       title: 'Car Show Entry',
       price: 20,
@@ -537,7 +523,7 @@ const JimmyJamApp = () => {
         'Trophies awarded in multiple categories',
         'Day-of entry available, limited spots'
       ],
-      url: 'https://form.jotform.com/jimmyjammarketing1/car-show-entry-form'
+      url: 'https://form.jotform.com/JJ2026/car-show-entry-form'
     }
   ];
 
