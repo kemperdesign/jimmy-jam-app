@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Jimmy Jam BBQ Slam</string>
+    <string name="title_activity_main">Jimmy Jam BBQ Slam</string>
+    <string name="package_name">com.jimmyjambbqslam.app</string>
+    <string name="custom_url_scheme">com.jimmyjambbqslam.app</string>
+</resources>
