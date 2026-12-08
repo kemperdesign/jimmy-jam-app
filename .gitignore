@@ -39,5 +39,9 @@ Thumbs.db
 .vercel
 .env*.local
 
+*.keystore
+*.jks
+secrets/
+
 # Internal CI setup notes (keep out of the public repo)
 CI_SETUP.md
