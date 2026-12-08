@@ -1,6 +1,8 @@
 name: Android Play build
 
 on:
+  push:
+    branches: [android-release]
   workflow_dispatch:
 
 jobs:
