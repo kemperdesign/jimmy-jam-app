@@ -305,7 +305,7 @@ export default function FestivalArtists({
           </div>
 
           {/* STICKY BOTTOM ACTION CTA (Matches reference right screen) */}
-          <div className="fixed bottom-0 left-0 right-0 p-4 bg-[#0B0F19]/90 backdrop-blur-md border-t border-slate-800 z-40">
+          <div className="fixed bottom-0 left-0 right-0 p-4 bg-[#0B0F19]/90 backdrop-blur-md border-t border-slate-800 z-40" style={{ paddingBottom: 'calc(1rem + var(--sab))' }}>
             <div className="max-w-md mx-auto flex items-center justify-between gap-3">
               <div>
                 <span className="text-[10px] text-slate-400 uppercase tracking-wider block">Admission</span>

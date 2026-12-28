@@ -485,6 +485,7 @@ export default function VenueMap({ venueLat = 29.7711, venueLon = -81.4526 }) {
             attribution='Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ'
             url="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}"
             maxZoom={19}
+            maxNativeZoom={16}
           />
 
           {/* Optional Official Aerial Festival Site Map Overlay */}

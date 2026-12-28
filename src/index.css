@@ -62,3 +62,14 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Space taken by the phone's status bar / notch (top) and navigation bar / home
+   indicator (bottom). Capacitor sets --safe-area-inset-* on Android; iOS and
+   browsers use env(). */
+:root {
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+}
+body {
+  padding-bottom: var(--sab);
+}
