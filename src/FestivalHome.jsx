@@ -542,6 +542,7 @@ export default function FestivalHome({
       {enlargedIndex !== null && (
         <div
           className="fixed inset-0 z-50 bg-black/95 backdrop-blur-md flex flex-col justify-between p-4 animate-in fade-in duration-200"
+          style={{ paddingTop: 'calc(1rem + var(--sat))' }}
           onClick={() => setEnlargedIndex(null)}
         >
           {/* Top Bar with Title and Close Button */}

@@ -261,6 +261,7 @@ const JimmyJamApp = () => {
         <button
           onClick={() => setShowSplash(false)}
           className="absolute bottom-6 right-6 z-20 px-4 py-2 rounded-full bg-black/60 hover:bg-black/80 backdrop-blur-md text-white text-xs font-bold uppercase tracking-wider border border-white/30 transition-all flex items-center gap-1.5 shadow-xl active:scale-95 cursor-pointer"
+          style={{ marginBottom: 'var(--sab)' }}
         >
           <span>Skip Intro</span>
           <span>→</span>
@@ -530,7 +531,7 @@ const JimmyJamApp = () => {
   return (
     <div className="min-h-screen bg-gray-100">
       {/* HEADER */}
-      <header className="sticky top-0 z-40 bg-red-700 text-white shadow-lg">
+      <header className="sticky top-0 z-40 bg-red-700 text-white shadow-lg" style={{ paddingTop: 'var(--sat)' }}>
         <div className="max-w-6xl mx-auto px-4 py-3">
           <div className="flex items-center justify-between">
             {activeNav !== 'home' ? (
@@ -865,6 +866,7 @@ const JimmyJamApp = () => {
                 <button
                   onClick={() => setLightboxOpen(false)}
                   className="absolute top-4 right-4 z-10 text-white bg-black/50 rounded-full p-2 hover:bg-black/70"
+                  style={{ marginTop: 'var(--sat)' }}
                 >
                   <X size={28} />
                 </button>
@@ -1517,9 +1519,9 @@ const JimmyJamApp = () => {
           />
 
           {/* Drawer content */}
-          <div className="relative w-80 max-w-[85vw] bg-white text-gray-800 shadow-2xl flex flex-col h-full z-10 animate-in slide-in-from-left duration-200">
+          <div className="relative w-80 max-w-[85vw] bg-white text-gray-800 shadow-2xl flex flex-col h-full z-10 animate-in slide-in-from-left duration-200" style={{ paddingBottom: 'var(--sab)' }}>
             {/* Drawer Header */}
-            <div className="bg-red-700 text-white p-4 flex items-center justify-between shadow-md">
+            <div className="bg-red-700 text-white p-4 flex items-center justify-between shadow-md" style={{ paddingTop: 'calc(1rem + var(--sat))' }}>
               <div className="flex items-center gap-2">
                 <span className="text-2xl">🔥</span>
                 <div>

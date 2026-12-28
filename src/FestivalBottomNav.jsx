@@ -66,6 +66,7 @@ export default function FestivalBottomNav({ activeNav, setActiveNav, showMoreMen
     <nav
       aria-label="Bottom Navigation"
       className="fixed bottom-3 inset-x-3 max-w-md mx-auto z-40 select-none"
+      style={{ bottom: 'max(0.75rem, calc(var(--sab) + 0.25rem))' }}
     >
       <div
         ref={containerRef}
